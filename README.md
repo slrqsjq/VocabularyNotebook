@@ -1,4 +1,4 @@
-# 单词本子 (Vocabulary Notebook)
+# 单词笔记 (Vocabulary Notebook)
 
 一款高端、优雅的单词记忆管理应用
 

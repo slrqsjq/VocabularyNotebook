@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">单词本子</string>
+    <string name="app_name">单词笔记</string>
     <string name="add_word">添加单词</string>
     <string name="today">今日</string>
     <string name="history">历史</string>
