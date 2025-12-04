@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_export"
+        android:title="导出"
+        android:icon="@android:drawable/ic_menu_upload"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_import"
+        android:title="导入"
+        android:icon="@android:drawable/ic_menu_upload_you_tube"
+        app:showAsAction="never" />
+</menu>

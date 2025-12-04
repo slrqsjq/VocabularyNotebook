@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">单词本子</string>
+    <string name="add_word">添加单词</string>
+    <string name="today">今日</string>
+    <string name="history">历史</string>
+    <string name="export">导出</string>
+    <string name="import_data">导入</string>
+</resources>
